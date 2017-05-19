@@ -1,0 +1,8 @@
+Welcome to the poc-pg-react-native wiki!
+
+Getting started steps:
+https://facebook.github.io/react-native/docs/getting-started.html
+
+2 important steps missing in FB guide
+* Add a `local.settings` file to the `/android` folder
+* before calling `react-native run-android`, you need to call `react-native start!`
