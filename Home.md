@@ -9,3 +9,6 @@ https://facebook.github.io/react-native/docs/getting-started.html
 
 to run on device instead of emulator:
 `adb reverse tcp:8081 tcp:8081`
+
+to use `.env` config:
+`react-native link react-native-config`
